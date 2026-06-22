@@ -1,0 +1,51 @@
+==============================================================
+  SISTEMA DE SEMÁFORO INTELIGENTE - CALLAO
+  Intersección: Av. Elmer Faucett x Av. Argentina
+  Servidor APP: 192.168.100.50  |  Puerto: 3000
+==============================================================
+
+  Endpoints activos:
+
+  [SEMÁFOROS]
+  GET  /api/v1/semaforos/estado
+  GET  /api/v1/semaforos/fases
+  POST /api/v1/semaforos/alerta-emergencia
+  POST /api/v1/semaforos/restablecer
+  POST /api/v1/semaforos/override-fase
+  POST /api/v1/semaforos/ajustar-ciclo
+
+  [SENSORES IoT]
+  GET  /api/v1/sensores
+  GET  /api/v1/sensores/tipos
+  GET  /api/v1/sensores/:id
+  POST /api/v1/sensores/lectura
+
+  [TRÁFICO]
+  GET  /api/v1/trafico/flujo
+  GET  /api/v1/trafico/estadisticas
+  POST /api/v1/trafico/vehiculo
+
+  [EMERGENCIAS]
+  GET  /api/v1/emergencias/historial
+  GET  /api/v1/emergencias/activa
+  POST /api/v1/emergencias/cancelar
+
+  [CALIDAD DE AIRE]
+  GET  /api/v1/calidad-aire
+  GET  /api/v1/calidad-aire/:ubicacion
+  POST /api/v1/calidad-aire/lectura
+
+  [PANELES VMS]
+  GET  /api/v1/vms/estado
+  POST /api/v1/vms/mensaje
+  POST /api/v1/vms/mensaje-global
+
+  [INTERSECCIÓN]
+  GET  /api/v1/interseccion/info
+
+  [SISTEMA]
+  GET  /api/v1/sistema/salud
+  GET  /api/v1/sistema/metricas
+
+==============================================================
+

@@ -1,0 +1,46 @@
+const app = require('./app');
+
+const PUERTO = process.env.PORT || 3000;
+
+app.listen(PUERTO, () => {
+    console.log('='.repeat(62));
+    console.log('  SISTEMA DE SEMÁFORO INTELIGENTE - CALLAO');
+    console.log('  Intersección: Av. Elmer Faucett x Av. Argentina');
+    console.log('  Servidor APP: 192.168.100.50  |  Puerto: ' + PUERTO);
+    console.log('='.repeat(62));
+    console.log('\n  Endpoints activos:\n');
+    console.log('  [SEMÁFOROS]');
+    console.log('  GET  /api/v1/semaforos/estado');
+    console.log('  GET  /api/v1/semaforos/fases');
+    console.log('  POST /api/v1/semaforos/alerta-emergencia');
+    console.log('  POST /api/v1/semaforos/restablecer');
+    console.log('  POST /api/v1/semaforos/override-fase');
+    console.log('  POST /api/v1/semaforos/ajustar-ciclo');
+    console.log('\n  [SENSORES IoT]');
+    console.log('  GET  /api/v1/sensores');
+    console.log('  GET  /api/v1/sensores/tipos');
+    console.log('  GET  /api/v1/sensores/:id');
+    console.log('  POST /api/v1/sensores/lectura');
+    console.log('\n  [TRÁFICO]');
+    console.log('  GET  /api/v1/trafico/flujo');
+    console.log('  GET  /api/v1/trafico/estadisticas');
+    console.log('  POST /api/v1/trafico/vehiculo');
+    console.log('\n  [EMERGENCIAS]');
+    console.log('  GET  /api/v1/emergencias/historial');
+    console.log('  GET  /api/v1/emergencias/activa');
+    console.log('  POST /api/v1/emergencias/cancelar');
+    console.log('\n  [CALIDAD DE AIRE]');
+    console.log('  GET  /api/v1/calidad-aire');
+    console.log('  GET  /api/v1/calidad-aire/:ubicacion');
+    console.log('  POST /api/v1/calidad-aire/lectura');
+    console.log('\n  [PANELES VMS]');
+    console.log('  GET  /api/v1/vms/estado');
+    console.log('  POST /api/v1/vms/mensaje');
+    console.log('  POST /api/v1/vms/mensaje-global');
+    console.log('\n  [INTERSECCIÓN]');
+    console.log('  GET  /api/v1/interseccion/info');
+    console.log('\n  [SISTEMA]');
+    console.log('  GET  /api/v1/sistema/salud');
+    console.log('  GET  /api/v1/sistema/metricas');
+    console.log('\n' + '='.repeat(62) + '\n');
+});
